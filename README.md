@@ -58,8 +58,8 @@
 <p align="right">
   <span>
     <a target="_blank"><img src="https://komarev.com/ghpvc/?username=dominick-ncogo&style=for-the-badge" alt="Profile views" height="25" /></a>
-    <a href="mailto:dominickncogo@gmail.com?subject=Hello%20Dominick"><img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" height="25" /></a>
-    <a href="https://portfolio-5pkx.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/portfolio-%2324292e.svg?&style=for-the-badge&logo=pfsense&logoColor=white&logoSize=30" alt="Portfolio" height="25" /></a>
-    <a href="https://www.linkedin.com/in/dominick-ncogo-gili/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="25" /></a>
+    <a href="mailto:dominickgili2002@gmail.com?subject=Hello%20Dominick"><img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" height="25" /></a>
+    <a href="https://dominickgili.com/" target="_blank"><img src="https://img.shields.io/badge/portfolio-%2324292e.svg?&style=for-the-badge&logo=pfsense&logoColor=white&logoSize=30" alt="Portfolio" height="25" /></a>
+    <a href="https://www.linkedin.com/in/dominick-gili/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="25" /></a>
   </span>
 </p>
