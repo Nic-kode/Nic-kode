@@ -33,6 +33,7 @@
           <img src="https://i.giphy.com/media/fsEaZldNC8A1PJ3mwp/200.webp" width="52" alt="CSS3 logo" />
           <img src="https://i.giphy.com/media/ln7z2eWriiQAllfVcn/200w.webp" width="52" alt="JavaScript logo" />
           <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="52" alt="React logo" />
+          <img src="https://icon.icepanel.io/Technology/svg/Tailwind-CSS.svg" width="52" alt="Tailwind log" />
           <img src="https://icon.icepanel.io/Technology/svg/TypeScript.svg" width="52" alt="TypeScript logo" />
           <img src="https://icon.icepanel.io/Technology/png-shadow-512/Next.js.png" width="52" alt="NextJS logo" />
           <img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="52" alt="Node logo" />
