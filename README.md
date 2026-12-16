@@ -24,7 +24,7 @@
 
 <h2>About Me</h1>
 <p>
-Hello, I'm Dominick. Im a <span style="font-weight: bold;">Full Stack</span> developer passionate about creating fast and scalable web & mobile applications from zero. 
+Hello, I'm Dominick. I'm a <span style="font-weight: bold;">Full Stack</span> developer passionate about creating fast and scalable web & mobile applications from zero. 
 </p>
 <!-- Favourite Stack-->
 <h2>Favourite Stack</h1>
