@@ -21,8 +21,22 @@
 @@ 💻Solving problems from home.@@
 ```
 
+
+<h2>About Me</h1>
+<p>
+Hello, I'm Dominick. Im a <span style="font-weight: bold;">Full Stack</span> developer passionate about creating fast and scalable web & mobile applications from zero. 
+</p>
+<!-- Favourite Stack-->
+<h2>Favourite Stack</h1>
+<span>
+  <img src="https://img.shields.io/badge/-ReactJs-61DAFB?logo=react&logoColor=white&style=for-the-badge" alt="reactjs" height="25" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="typescript" height="25" />
+  <img src="https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="nextjs" height="25" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-grey?style=for-the-badge&logo=tailwind-css&logoColor=38B2AC" alt="tailwind" height="25" />
+</span>
+
   <!-- Skills and Tools-->
----
+<h2>Skills</h1>
 <table align="center">
     <tr>
         <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">
