@@ -45,7 +45,7 @@
         <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">
           <img src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" width="30" alt="Tools gif">
         </td>
-        <td>
+        <td style="width: 100%; display: flex; justify-content: space-between;">
           <img src="https://img.icons8.com/color/48/000000/visual-studio-code-2019.png" width="50" alt="Visual Studio logo" />
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="50" alt="Git logo" />
           <img src="https://img.icons8.com/fluent/48/000000/github.png" width="55" alt="Github logo" />
