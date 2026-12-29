@@ -48,7 +48,7 @@ Hello, I'm Dominick. I'm a <span style="font-weight: bold;">Full Stack</span> de
           <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="52" alt="React logo" />
           <img src="https://icon.icepanel.io/Technology/svg/Tailwind-CSS.svg" width="52" alt="Tailwind log" />
           <img src="https://icon.icepanel.io/Technology/svg/TypeScript.svg" width="52" alt="TypeScript logo" />
-          <img src="https://icon.icepanel.io/Technology/png-shadow-512/Next.js.png" width="52" alt="NextJS logo" />
+          <!-- <img src="https://icon.icepanel.io/Technology/png-shadow-512/Next.js.png" width="52" alt="NextJS logo" /> -->
           <img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="52" alt="Node logo" />
           <img src="https://icon.icepanel.io/Technology/png-shadow-512/Express.png" width="52" alt="Express logo"/>
           <img src="https://icon.icepanel.io/Technology/svg/MongoDB.svg" width="52" alt="MongoDB logo" />
